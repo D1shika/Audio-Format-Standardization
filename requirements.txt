@@ -1,0 +1,18 @@
+# Audio Format Standardization Utility — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core audio processing
+pydub>=0.25.1          # High-level audio manipulation (wraps ffmpeg)
+librosa>=0.10.1        # Advanced audio analysis / feature extraction
+soundfile>=0.12.1      # Fast WAV / FLAC read-write via libsndfile
+audioread>=3.0.1       # Multi-backend audio decoding (used internally by librosa)
+
+# Numerical / scientific
+numpy>=1.24.0          # Array operations (required by librosa)
+
+# GUI (optional — only needed for --gui mode)
+# tkinter is part of Python's standard library on most platforms.
+# If it is missing, install the system package:
+#   Ubuntu/Debian : sudo apt-get install python3-tk
+#   macOS         : brew install python-tk
+#   Windows       : re-run the Python installer and tick "tcl/tk and IDLE"
